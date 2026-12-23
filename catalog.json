@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Free 插件市场",
   "description": "Free 本体与官方签名插件的自建市场目录",
-  "updatedAt": "2026-12-23T18:10:13+08:00",
+  "updatedAt": "2026-12-23T19:29:49+08:00",
   "mirrors": [
     {
       "name": "gh-proxy.com",
@@ -18,11 +18,11 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/host.png",
       "versions": [
         {
-          "version": "1.0.1",
+          "version": "1.0.2",
           "abi": "universal",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/Free_Mobile_1.0.1-universal.apk",
-          "size": 17123595,
-          "sha256": "bb91ab5a8071b0def7dfa13a0f3250895b0966e214d18696576e80daf8cfe2cd",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/Free_Mobile_1.0.2-universal.apk",
+          "size": 17127691,
+          "sha256": "05586d2eab3f8f5a1e231d5e1c18e860dfb48d482925049cdf0d5084ea3ecece",
           "minSdk": 26,
           "publishedAt": "2026-12-23",
           "notes": "覆盖安装需与已安装本体同签名"
@@ -30,54 +30,27 @@
       ]
     },
     {
-      "id": "ijk",
-      "name": "IJK 播放内核",
+      "id": "python",
+      "name": "Python 运行时",
       "kind": "plugin",
-      "description": "IJKPlayer 解码与播放",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/ijk.png",
+      "description": "Chaquopy Python 运行时与依赖",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/python.png",
       "versions": [
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ijk-armeabi-v7a.koreplugin",
-          "size": 5844677,
-          "sha256": "73f277cb1ddc0abbde54c4c8bb5d4baf698469613e3dc0ce906b2e2b88363555",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/python-armeabi-v7a.koreplugin",
+          "size": 12299190,
+          "sha256": "657f6a08abe3dcb08b9751ebfdaf7d27d178fe15c3ae9fde7ce0a89c460cfd42",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ijk-arm64-v8a.koreplugin",
-          "size": 6253186,
-          "sha256": "9f121c61be152b5bfdf735543eb3a5c823ffda330f89087b1965e840b53c11fe",
-          "minSdk": 26,
-          "publishedAt": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "media3",
-      "name": "Media3 播放内核",
-      "kind": "plugin",
-      "description": "ExoPlayer/Media3 解码与播放",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/media3.png",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/media3-armeabi-v7a.koreplugin",
-          "size": 13463772,
-          "sha256": "4540558f8f354aae752ab2948f82633d47d668d1ba80dfc2381ba7530f2a6b89",
-          "minSdk": 26,
-          "publishedAt": "2026-12-23"
-        },
-        {
-          "version": "1.0.0",
-          "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/media3-arm64-v8a.koreplugin",
-          "size": 14089661,
-          "sha256": "b525287dc08941aced405d2dfc4cfb8ca92d47baf76ba301ffe0a341016d4e52",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/python-arm64-v8a.koreplugin",
+          "size": 12949323,
+          "sha256": "3f8232dc0797a7309b18762f4865f9ba43429e8d70006c37c2b5d48d2cb7d1d4",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -111,6 +84,33 @@
       ]
     },
     {
+      "id": "ijk",
+      "name": "IJK 播放内核",
+      "kind": "plugin",
+      "description": "IJKPlayer 解码与播放",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/ijk.png",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ijk-armeabi-v7a.koreplugin",
+          "size": 5844677,
+          "sha256": "73f277cb1ddc0abbde54c4c8bb5d4baf698469613e3dc0ce906b2e2b88363555",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ijk-arm64-v8a.koreplugin",
+          "size": 6253186,
+          "sha256": "9f121c61be152b5bfdf735543eb3a5c823ffda330f89087b1965e840b53c11fe",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "java",
       "name": "Java 运行时",
       "kind": "plugin",
@@ -138,27 +138,54 @@
       ]
     },
     {
-      "id": "python",
-      "name": "Python 运行时",
+      "id": "media3",
+      "name": "Media3 播放内核",
       "kind": "plugin",
-      "description": "Chaquopy Python 运行时与依赖",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/python.png",
+      "description": "ExoPlayer/Media3 解码与播放",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/media3.png",
       "versions": [
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/python-armeabi-v7a.koreplugin",
-          "size": 12299190,
-          "sha256": "657f6a08abe3dcb08b9751ebfdaf7d27d178fe15c3ae9fde7ce0a89c460cfd42",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/media3-armeabi-v7a.koreplugin",
+          "size": 13463772,
+          "sha256": "4540558f8f354aae752ab2948f82633d47d668d1ba80dfc2381ba7530f2a6b89",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/python-arm64-v8a.koreplugin",
-          "size": 12949323,
-          "sha256": "3f8232dc0797a7309b18762f4865f9ba43429e8d70006c37c2b5d48d2cb7d1d4",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/media3-arm64-v8a.koreplugin",
+          "size": 14089661,
+          "sha256": "b525287dc08941aced405d2dfc4cfb8ca92d47baf76ba301ffe0a341016d4e52",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "name": "界面插件",
+      "kind": "plugin",
+      "description": "首页、设置与播放界面",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/ui.png",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "abi": "armeabi-v7a",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ui-armeabi-v7a.koreplugin",
+          "size": 5306832,
+          "sha256": "27ab4c44377992b43d87af9ae231b891bae32a0510ea87d44b5fb619ae84ac78",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.1",
+          "abi": "arm64-v8a",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ui-arm64-v8a.koreplugin",
+          "size": 5307147,
+          "sha256": "c12d0f50989b4fab28be14c24f7df5efddeee814fe7e86008967939d57c01dd4",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -192,54 +219,27 @@
       ]
     },
     {
-      "id": "ui",
-      "name": "界面插件",
+      "id": "webpages",
+      "name": "网页",
       "kind": "plugin",
-      "description": "首页、设置与播放界面",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/ui.png",
+      "description": "从底部导航浏览网页，支持媒体资源与播放",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/webpages.png",
       "versions": [
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ui-armeabi-v7a.koreplugin",
-          "size": 5301025,
-          "sha256": "2d32f4de12e8b611262bac1d7aa0772376e01a49cc643b3eb377cf9374b2bcb7",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/webpages-armeabi-v7a.koreplugin",
+          "size": 112777,
+          "sha256": "83769d6f4a0b35fe0c387b97f29b62e3611f002ed3a06528f5dcc9d38e96544e",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ui-arm64-v8a.koreplugin",
-          "size": 5301340,
-          "sha256": "f7abc17e87a88ff50552dbdb8923e4b1c5a939316591ad7def80e4522cf0a0fb",
-          "minSdk": 26,
-          "publishedAt": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "zhuiju",
-      "name": "追剧",
-      "kind": "plugin",
-      "description": "追剧推荐、追更周历与剧评",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/zhuiju.png",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/zhuiju-armeabi-v7a.koreplugin",
-          "size": 637802,
-          "sha256": "6c07d4245f642d85b60c2e2df3b31df09f8f437908afb726d92d999438fca66e",
-          "minSdk": 26,
-          "publishedAt": "2026-12-23"
-        },
-        {
-          "version": "1.0.0",
-          "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/zhuiju-arm64-v8a.koreplugin",
-          "size": 637799,
-          "sha256": "10bb5624ddf29c30a945a6a029f4bb1192337ef9af39fa1fbc84b3105edc1f2f",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/webpages-arm64-v8a.koreplugin",
+          "size": 112777,
+          "sha256": "89127479cb7d2834cebae5ac6cdc2663cf0cb88b66c3cd0fcf424d69485b1578",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -273,27 +273,27 @@
       ]
     },
     {
-      "id": "webpages",
-      "name": "网页",
+      "id": "zhuiju",
+      "name": "追剧",
       "kind": "plugin",
-      "description": "从底部导航浏览网页，支持媒体资源与播放",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/webpages.png",
+      "description": "追剧推荐、追更周历与剧评",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/zhuiju.png",
       "versions": [
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/webpages-armeabi-v7a.koreplugin",
-          "size": 112777,
-          "sha256": "83769d6f4a0b35fe0c387b97f29b62e3611f002ed3a06528f5dcc9d38e96544e",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/zhuiju-armeabi-v7a.koreplugin",
+          "size": 637802,
+          "sha256": "6c07d4245f642d85b60c2e2df3b31df09f8f437908afb726d92d999438fca66e",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/webpages-arm64-v8a.koreplugin",
-          "size": 112777,
-          "sha256": "89127479cb7d2834cebae5ac6cdc2663cf0cb88b66c3cd0fcf424d69485b1578",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/zhuiju-arm64-v8a.koreplugin",
+          "size": 637799,
+          "sha256": "10bb5624ddf29c30a945a6a029f4bb1192337ef9af39fa1fbc84b3105edc1f2f",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
