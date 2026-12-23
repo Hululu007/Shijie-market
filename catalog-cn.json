@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "name": "Free 插件市场",
+  "description": "Free 本体与官方签名插件的自建市场目录",
+  "updatedAt": "2026-12-23T16:27:59+08:00",
+  "entries": [
+    {
+      "id": "host",
+      "name": "Free 本体",
+      "kind": "host",
+      "description": "播放器本体（含守卫与插件框架）",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/Free_Mobile_1.0.0-universal.apk",
+          "size": 17123595,
+          "sha256": "9c1a36686ebaa08a167e4ede434e6dd81325cc9c250326d66b79b790227ea9cf",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23",
+          "notes": "覆盖安装需与已安装本体同签名"
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python 运行时",
+      "kind": "plugin",
+      "description": "Chaquopy Python 运行时与依赖",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/python-arm64-v8a.koreplugin",
+          "size": 12949323,
+          "sha256": "3f8232dc0797a7309b18762f4865f9ba43429e8d70006c37c2b5d48d2cb7d1d4",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/python-armeabi-v7a.koreplugin",
+          "size": 12299190,
+          "sha256": "657f6a08abe3dcb08b9751ebfdaf7d27d178fe15c3ae9fde7ce0a89c460cfd42",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "name": "界面插件",
+      "kind": "plugin",
+      "description": "首页、设置与播放界面",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ui-arm64-v8a.koreplugin",
+          "size": 5301340,
+          "sha256": "f7abc17e87a88ff50552dbdb8923e4b1c5a939316591ad7def80e4522cf0a0fb",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ui-armeabi-v7a.koreplugin",
+          "size": 5301025,
+          "sha256": "2d32f4de12e8b611262bac1d7aa0772376e01a49cc643b3eb377cf9374b2bcb7",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "java",
+      "name": "Java 运行时",
+      "kind": "plugin",
+      "description": "Java 脚本引擎",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/java-arm64-v8a.koreplugin",
+          "size": 16250,
+          "sha256": "0de34952ec559df9ce60878d8d00f7bd0c3244c4051c7b6dd7ba22bbd6f9bab6",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/java-armeabi-v7a.koreplugin",
+          "size": 16251,
+          "sha256": "849b7afaa0db7bb96fac42e660dd61e4139c8fa2356f70e047bb8f0b4c840abd",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ijk",
+      "name": "IJK 播放内核",
+      "kind": "plugin",
+      "description": "IJKPlayer 解码与播放",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ijk-arm64-v8a.koreplugin",
+          "size": 6253186,
+          "sha256": "9f121c61be152b5bfdf735543eb3a5c823ffda330f89087b1965e840b53c11fe",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ijk-armeabi-v7a.koreplugin",
+          "size": 5844677,
+          "sha256": "73f277cb1ddc0abbde54c4c8bb5d4baf698469613e3dc0ce906b2e2b88363555",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "node",
+      "name": "Node.js 运行时",
+      "kind": "plugin",
+      "description": "嵌入式 Node.js 运行时",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/node-arm64-v8a.koreplugin",
+          "size": 37245111,
+          "sha256": "a84362914e071dcbd564e23a52552e7cc59bfad66027bbe02315ae2fad09b770",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/node-armeabi-v7a.koreplugin",
+          "size": 36272101,
+          "sha256": "16597298fd3fd7cecd2d264b4e7bfca43ba8bf861693df7722bf91f25f14f25a",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "media3",
+      "name": "Media3 播放内核",
+      "kind": "plugin",
+      "description": "ExoPlayer/Media3 解码与播放",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/media3-arm64-v8a.koreplugin",
+          "size": 14089661,
+          "sha256": "b525287dc08941aced405d2dfc4cfb8ca92d47baf76ba301ffe0a341016d4e52",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/media3-armeabi-v7a.koreplugin",
+          "size": 13463772,
+          "sha256": "4540558f8f354aae752ab2948f82633d47d668d1ba80dfc2381ba7530f2a6b89",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "quickjs",
+      "name": "QuickJS 运行时",
+      "kind": "plugin",
+      "description": "QuickJS 脚本引擎",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/quickjs-arm64-v8a.koreplugin",
+          "size": 929649,
+          "sha256": "b591fa58a919af9487923325378c30469c35daa4f8a4a1bd05b9c086c380c3ea",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/quickjs-armeabi-v7a.koreplugin",
+          "size": 880851,
+          "sha256": "83d1dedfc3f0797e3ab01f976d9c0c947541dfc9c1a4c843ddf89bb04ae8e816",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "zhuiju",
+      "name": "追剧",
+      "kind": "plugin",
+      "description": "追剧推荐、追更周历与剧评",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/zhuiju-arm64-v8a.koreplugin",
+          "size": 637799,
+          "sha256": "10bb5624ddf29c30a945a6a029f4bb1192337ef9af39fa1fbc84b3105edc1f2f",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/zhuiju-armeabi-v7a.koreplugin",
+          "size": 637802,
+          "sha256": "6c07d4245f642d85b60c2e2df3b31df09f8f437908afb726d92d999438fca66e",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "webpages",
+      "name": "网页",
+      "kind": "plugin",
+      "description": "从底部导航浏览网页，支持媒体资源与播放",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/webpages-arm64-v8a.koreplugin",
+          "size": 112777,
+          "sha256": "89127479cb7d2834cebae5ac6cdc2663cf0cb88b66c3cd0fcf424d69485b1578",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/webpages-armeabi-v7a.koreplugin",
+          "size": 112777,
+          "sha256": "83769d6f4a0b35fe0c387b97f29b62e3611f002ed3a06528f5dcc9d38e96544e",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "nodeprojects",
+      "name": "Node.js 项目",
+      "kind": "plugin",
+      "description": "Node.js 项目导入、依赖安装与运行",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/nodeprojects-arm64-v8a.koreplugin",
+          "size": 227976,
+          "sha256": "d521e10d20e5d593ce7d7d322ddc7d7c88ac177ff4fb46a38e9305f35e7721c5",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/nodeprojects-armeabi-v7a.koreplugin",
+          "size": 227979,
+          "sha256": "d88b96b63f3eed9650b9b4f2d891d220a973fe2d2deadb6c5ea075f7df51427b",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "demo",
+      "name": "计算器 Demo",
+      "kind": "plugin",
+      "description": "独立扩展示例：表达式计算",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/demo-arm64-v8a.koreplugin",
+          "size": 66756,
+          "sha256": "5d53e12f4806b7af66ec24c0cd5c7cc7a3ea0855487a473ae7cb9fbc3709f3c9",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/demo-armeabi-v7a.koreplugin",
+          "size": 66758,
+          "sha256": "0d5291c1152e9a70e881bfad658b9363ccbf8d3ca6165f7f56f9db2632f0a6ca",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}
