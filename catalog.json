@@ -20,7 +20,7 @@
         {
           "version": "1.0.3",
           "abi": "universal",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/Free_Mobile_1.0.3-universal.apk",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/Free_Mobile_1.0.3-universal.apk",
           "size": 17127691,
           "sha256": "40853639b98b55cc634d590089be3a7a8cdbd0488cb360791258afe92e2b989d",
           "minSdk": 26,
@@ -39,7 +39,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/python-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/python-armeabi-v7a.koreplugin",
           "size": 12299190,
           "sha256": "657f6a08abe3dcb08b9751ebfdaf7d27d178fe15c3ae9fde7ce0a89c460cfd42",
           "minSdk": 26,
@@ -48,7 +48,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/python-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/python-arm64-v8a.koreplugin",
           "size": 12949323,
           "sha256": "3f8232dc0797a7309b18762f4865f9ba43429e8d70006c37c2b5d48d2cb7d1d4",
           "minSdk": 26,
@@ -66,7 +66,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/node-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/node-armeabi-v7a.koreplugin",
           "size": 36272101,
           "sha256": "16597298fd3fd7cecd2d264b4e7bfca43ba8bf861693df7722bf91f25f14f25a",
           "minSdk": 26,
@@ -75,7 +75,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/node-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/node-arm64-v8a.koreplugin",
           "size": 37245111,
           "sha256": "a84362914e071dcbd564e23a52552e7cc59bfad66027bbe02315ae2fad09b770",
           "minSdk": 26,
@@ -93,7 +93,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ijk-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/ijk-armeabi-v7a.koreplugin",
           "size": 5844677,
           "sha256": "73f277cb1ddc0abbde54c4c8bb5d4baf698469613e3dc0ce906b2e2b88363555",
           "minSdk": 26,
@@ -102,7 +102,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ijk-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/ijk-arm64-v8a.koreplugin",
           "size": 6253186,
           "sha256": "9f121c61be152b5bfdf735543eb3a5c823ffda330f89087b1965e840b53c11fe",
           "minSdk": 26,
@@ -120,7 +120,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/java-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/java-armeabi-v7a.koreplugin",
           "size": 16251,
           "sha256": "849b7afaa0db7bb96fac42e660dd61e4139c8fa2356f70e047bb8f0b4c840abd",
           "minSdk": 26,
@@ -129,7 +129,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/java-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/java-arm64-v8a.koreplugin",
           "size": 16250,
           "sha256": "0de34952ec559df9ce60878d8d00f7bd0c3244c4051c7b6dd7ba22bbd6f9bab6",
           "minSdk": 26,
@@ -147,7 +147,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/media3-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/media3-armeabi-v7a.koreplugin",
           "size": 13463772,
           "sha256": "4540558f8f354aae752ab2948f82633d47d668d1ba80dfc2381ba7530f2a6b89",
           "minSdk": 26,
@@ -156,7 +156,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/media3-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/media3-arm64-v8a.koreplugin",
           "size": 14089661,
           "sha256": "b525287dc08941aced405d2dfc4cfb8ca92d47baf76ba301ffe0a341016d4e52",
           "minSdk": 26,
@@ -174,7 +174,7 @@
         {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ui-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/ui-armeabi-v7a.koreplugin",
           "size": 5306832,
           "sha256": "27ab4c44377992b43d87af9ae231b891bae32a0510ea87d44b5fb619ae84ac78",
           "minSdk": 26,
@@ -183,7 +183,7 @@
         {
           "version": "1.0.1",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/ui-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/ui-arm64-v8a.koreplugin",
           "size": 5307147,
           "sha256": "c12d0f50989b4fab28be14c24f7df5efddeee814fe7e86008967939d57c01dd4",
           "minSdk": 26,
@@ -201,7 +201,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/quickjs-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/quickjs-armeabi-v7a.koreplugin",
           "size": 880851,
           "sha256": "83d1dedfc3f0797e3ab01f976d9c0c947541dfc9c1a4c843ddf89bb04ae8e816",
           "minSdk": 26,
@@ -210,7 +210,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/quickjs-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/quickjs-arm64-v8a.koreplugin",
           "size": 929649,
           "sha256": "b591fa58a919af9487923325378c30469c35daa4f8a4a1bd05b9c086c380c3ea",
           "minSdk": 26,
@@ -228,7 +228,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/webpages-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/webpages-armeabi-v7a.koreplugin",
           "size": 112777,
           "sha256": "83769d6f4a0b35fe0c387b97f29b62e3611f002ed3a06528f5dcc9d38e96544e",
           "minSdk": 26,
@@ -237,7 +237,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/webpages-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/webpages-arm64-v8a.koreplugin",
           "size": 112777,
           "sha256": "89127479cb7d2834cebae5ac6cdc2663cf0cb88b66c3cd0fcf424d69485b1578",
           "minSdk": 26,
@@ -255,7 +255,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/demo-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/demo-armeabi-v7a.koreplugin",
           "size": 66758,
           "sha256": "0d5291c1152e9a70e881bfad658b9363ccbf8d3ca6165f7f56f9db2632f0a6ca",
           "minSdk": 26,
@@ -264,7 +264,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/demo-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/demo-arm64-v8a.koreplugin",
           "size": 66756,
           "sha256": "5d53e12f4806b7af66ec24c0cd5c7cc7a3ea0855487a473ae7cb9fbc3709f3c9",
           "minSdk": 26,
@@ -282,7 +282,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/zhuiju-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/zhuiju-armeabi-v7a.koreplugin",
           "size": 637802,
           "sha256": "6c07d4245f642d85b60c2e2df3b31df09f8f437908afb726d92d999438fca66e",
           "minSdk": 26,
@@ -291,7 +291,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/zhuiju-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/zhuiju-arm64-v8a.koreplugin",
           "size": 637799,
           "sha256": "10bb5624ddf29c30a945a6a029f4bb1192337ef9af39fa1fbc84b3105edc1f2f",
           "minSdk": 26,
@@ -309,7 +309,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/nodeprojects-armeabi-v7a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/nodeprojects-armeabi-v7a.koreplugin",
           "size": 227979,
           "sha256": "d88b96b63f3eed9650b9b4f2d891d220a973fe2d2deadb6c5ea075f7df51427b",
           "minSdk": 26,
@@ -318,7 +318,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/nodeprojects-arm64-v8a.koreplugin",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.3/nodeprojects-arm64-v8a.koreplugin",
           "size": 227976,
           "sha256": "d521e10d20e5d593ce7d7d322ddc7d7c88ac177ff4fb46a38e9305f35e7721c5",
           "minSdk": 26,
