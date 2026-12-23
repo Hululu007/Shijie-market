@@ -22,12 +22,14 @@ https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/catal
 在源码仓 `H:\Koreplay` 里：
 
 ```powershell
+pwsh tools/make-market-icons.ps1 -Output ..\Koreplay-market\icons
 pwsh tools/build-plugin-market.ps1 -FlatUrls `
   -BaseUrl "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/" `
+  -IconBase "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/" `
   -Mirrors "gh-proxy.com=https://gh-proxy.com/"
 ```
 
-`-Mirrors` 可给多条（`名称=前缀`），宿主会把它们列成可选线路。换加速服务时改这一处重跑即可。
+`-Mirrors` 可给多条（`名称=前缀`），宿主会把它们列成可选线路。换加速服务时改这一处重跑即可；`-IconBase` 留空则条目不带图标。
 
 ## 关于 Git LFS
 
@@ -46,7 +48,8 @@ pwsh tools/build-plugin-market.ps1 -FlatUrls `
 
 | 文件 | 说明 |
 | --- | --- |
-| `catalog.json` | 市场索引（`schemaVersion: 1`），含本体与 11 个插件、各 ABI 版本号、体积与 SHA-256 |
+| `catalog.json` | 市场索引（`schemaVersion: 1`），含本体与 11 个插件、各 ABI 版本号、体积与 SHA-256，以及内置的 `mirrors` 加速线路 |
+| `icons/<id>.png` | 各组件图标，由主仓 `tools/make-market-icons.ps1` 生成 |
 | `Free_Mobile_1.0.0-universal.apk` | 本体 APK（与 Release `v1.0.0` 同一产物） |
 | `<id>-<abi>.koreplugin` | 插件包，`id` 为 ui / media3 / ijk / python / node / quickjs / java / demo / zhuiju / nodeprojects / webpages |
 
