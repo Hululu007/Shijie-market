@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Free 插件市场",
   "description": "Free 本体与官方签名插件的自建市场目录",
-  "updatedAt": "2026-12-23T19:29:49+08:00",
+  "updatedAt": "2026-12-23T19:49:15+08:00",
   "mirrors": [
     {
       "name": "gh-proxy.com",
@@ -18,11 +18,11 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/host.png",
       "versions": [
         {
-          "version": "1.0.2",
+          "version": "1.0.3",
           "abi": "universal",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/Free_Mobile_1.0.2-universal.apk",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/Free_Mobile_1.0.3-universal.apk",
           "size": 17127691,
-          "sha256": "05586d2eab3f8f5a1e231d5e1c18e860dfb48d482925049cdf0d5084ea3ecece",
+          "sha256": "40853639b98b55cc634d590089be3a7a8cdbd0488cb360791258afe92e2b989d",
           "minSdk": 26,
           "publishedAt": "2026-12-23",
           "notes": "覆盖安装需与已安装本体同签名"
