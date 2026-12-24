@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Free 插件市场",
   "description": "Free 本体与官方签名插件的自建市场目录",
-  "updatedAt": "2026-12-23T20:23:16+08:00",
+  "updatedAt": "2026-12-24T08:19:02+08:00",
   "mirrors": [
     {
       "name": "gh-proxy.com",
@@ -18,13 +18,13 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/host.png",
       "versions": [
         {
-          "version": "1.0.4",
+          "version": "1.0.5",
           "abi": "universal",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.4/Free_Mobile_1.0.4-universal.apk",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.5/Free_Mobile_1.0.5-universal.apk",
           "size": 17127683,
-          "sha256": "8bfeb5d69bf49bc26746ee0d6964b190f25076f4bbbe3943bb2e8725c69bc866",
+          "sha256": "a65c0bc1d57b527bbff85dd8f892482706ff1fdea0699861902340d6c5b31a1c",
           "minSdk": 26,
-          "publishedAt": "2026-12-23",
+          "publishedAt": "2026-12-24",
           "notes": "覆盖安装需与已安装本体同签名"
         }
       ]
@@ -172,22 +172,22 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/ui.png",
       "versions": [
         {
-          "version": "1.0.2",
+          "version": "1.0.5",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.4/ui-armeabi-v7a.koreplugin",
-          "size": 5307176,
-          "sha256": "518de2c91f6125bbecbd2b67a659eb104d62be160743ba2ccce57993da7072c2",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.5/ui-armeabi-v7a.koreplugin",
+          "size": 5307850,
+          "sha256": "7698b04a6cb5376f29a8d53260fa9e04c631db8e94d89d97c56d6bc2bc3c7a41",
           "minSdk": 26,
-          "publishedAt": "2026-12-23"
+          "publishedAt": "2026-12-24"
         },
         {
-          "version": "1.0.2",
+          "version": "1.0.5",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.4/ui-arm64-v8a.koreplugin",
-          "size": 5307490,
-          "sha256": "d521c0467a27259340185fd74d48203d789801a136ac5ba801ce41c395a3925d",
+          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/market-1.0.5/ui-arm64-v8a.koreplugin",
+          "size": 5308163,
+          "sha256": "4318a065fcec2eb533f17a8b2d39bbc2003b63395c10087ef52b5c635fbfb2ad",
           "minSdk": 26,
-          "publishedAt": "2026-12-23"
+          "publishedAt": "2026-12-24"
         }
       ]
     },

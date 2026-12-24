@@ -50,7 +50,7 @@ pwsh tools/build-plugin-market.ps1 -FlatUrls `
 | --- | --- |
 | `catalog.json` | 市场索引（`schemaVersion: 1`），含本体与 11 个插件、各 ABI 版本号、体积与 SHA-256，以及内置的 `mirrors` 加速线路 |
 | `icons/<id>.png` | 各组件图标，由主仓 `tools/make-market-icons.ps1` 生成 |
-| `Free_Mobile_1.0.0-universal.apk` | 本体 APK（与 Release `v1.0.0` 同一产物） |
+| `Free_Mobile_1.0.5-universal.apk` | 本体 APK（与主仓 `v1.0.5` 同一产物；旧版本包见对应 `market-1.0.x` 标签） |
 | `<id>-<abi>.koreplugin` | 插件包，`id` 为 ui / media3 / ijk / python / node / quickjs / java / demo / zhuiju / nodeprojects / webpages |
 
 所有包均由 `H:\Koreplay` 仓库的 `tools/build-plugin-market.ps1 -FlatUrls` 从同一次 release 构建产物生成，`sha256` 按实际文件计算，宿主下载后会自行校验；签名证书 SHA-256 为 `b25fde7e99748f121df1d8f0d035761c1e6070429a6e2abb127922f87f92d019`。
