@@ -19,7 +19,11 @@ on:
         type: string
         default: ''
   schedule:
-    - cron: '17 * * * *'
+    # GitHub 的 cron 是尽力而为：实测本仓 2026-12-24 15:17 / 16:17 / 17:17 UTC 三个整点
+    # 都没投递（event:schedule 查询 0 条，平台状态正常），所以一个整点只留一次等于
+    # 掉一次就干等一小时。改成每小时三次，任一 tick 命中就能把新版本收进来；
+    # 空跑一次约 25 秒，跳过路径不做任何写操作。
+    - cron: '7,27,47 * * * *'
 
 permissions:
   contents: write
