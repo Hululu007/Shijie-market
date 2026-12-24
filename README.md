@@ -1,13 +1,13 @@
-# Koreplay-market · 视界 插件市场
+# Shijie-market · 视界 插件市场
 
-这是 [视界](https://github.com/fandouniuniune-prog/Koreplay)（Android 媒体播放器）的**公开插件市场目录**，只存放构建产物，不含源码。
+这是 [视界](https://github.com/fandouniuniune-prog/Shijie)（Android 媒体播放器）的**公开插件市场目录**，只存放构建产物，不含源码。
 
 ## 在 App 里使用
 
 设置 → 插件管理 → 浏览插件市场 → 顶部「未连接市场 · 点击配置」→ 填入地址，点「保存并连接」。
 
 ```
-https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/catalog.json
+https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/catalog.json
 ```
 
 **只有这一个地址。** 下载线路不用改地址，也不用改前缀：目录里已内置 `mirrors`，连上之后：
@@ -19,13 +19,13 @@ https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/catal
 
 ## 重新生成
 
-在源码仓 `H:\Koreplay` 里：
+在源码仓根目录里：
 
 ```powershell
-pwsh tools/make-market-icons.ps1 -Output ..\Koreplay-market\icons
+pwsh tools/make-market-icons.ps1 -Output ..\Shijie-market\icons
 pwsh tools/build-plugin-market.ps1 -FlatUrls `
-  -BaseUrl "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/" `
-  -IconBase "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/" `
+  -BaseUrl "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/" `
+  -IconBase "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/" `
   -Mirrors "gh-proxy.com=https://gh-proxy.com/"
 ```
 
@@ -50,10 +50,10 @@ pwsh tools/build-plugin-market.ps1 -FlatUrls `
 | --- | --- |
 | `catalog.json` | 市场索引（`schemaVersion: 1`），含本体与 11 个插件、各 ABI 版本号、体积与 SHA-256，以及内置的 `mirrors` 加速线路 |
 | `icons/<id>.png` | 各组件图标，由主仓 `tools/make-market-icons.ps1` 生成 |
-| `Free_Mobile_1.0.5-universal.apk` | 本体 APK（与主仓 `v1.0.5` 同一产物；旧版本包见对应 `market-1.0.x` 标签） |
+| `Shijie_Mobile_1.0.5-universal.apk` | 本体 APK（与主仓 `v1.0.5` 同一产物；旧版本包见对应 `market-1.0.x` 标签） |
 | `<id>-<abi>.koreplugin` | 插件包，`id` 为 ui / media3 / ijk / python / node / quickjs / java / demo / zhuiju / nodeprojects / webpages |
 
-所有包均由 `H:\Koreplay` 仓库的 `tools/build-plugin-market.ps1 -FlatUrls` 从同一次 release 构建产物生成，`sha256` 按实际文件计算，宿主下载后会自行校验；签名证书 SHA-256 为 `b25fde7e99748f121df1d8f0d035761c1e6070429a6e2abb127922f87f92d019`。
+所有包均由 源码仓的 `tools/build-plugin-market.ps1 -FlatUrls` 从同一次 release 构建产物生成，`sha256` 按实际文件计算，宿主下载后会自行校验；签名证书 SHA-256 为 `b25fde7e99748f121df1d8f0d035761c1e6070429a6e2abb127922f87f92d019`。
 
 ## 来源与授权
 
