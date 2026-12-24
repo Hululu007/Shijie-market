@@ -15,7 +15,7 @@
       "name": "视界 本体",
       "kind": "host",
       "description": "播放器本体（含守卫与插件框架）",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/host.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/host.png",
       "versions": [
         {
           "version": "1.0.8",
@@ -34,7 +34,7 @@
       "name": "Python 运行时",
       "kind": "plugin",
       "description": "Chaquopy Python 运行时与依赖",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/python.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/python.png",
       "versions": [
         {
           "version": "1.0.1",
@@ -61,7 +61,7 @@
       "name": "Node.js 运行时",
       "kind": "plugin",
       "description": "嵌入式 Node.js 运行时",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/node.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/node.png",
       "versions": [
         {
           "version": "1.0.1",
@@ -88,7 +88,7 @@
       "name": "IJK 播放内核",
       "kind": "plugin",
       "description": "IJKPlayer 解码与播放",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/ijk.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/ijk.png",
       "versions": [
         {
           "version": "1.0.1",
@@ -115,7 +115,7 @@
       "name": "Java 运行时",
       "kind": "plugin",
       "description": "Java 脚本引擎",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/java.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/java.png",
       "versions": [
         {
           "version": "1.0.1",
@@ -142,7 +142,7 @@
       "name": "Media3 播放内核",
       "kind": "plugin",
       "description": "ExoPlayer/Media3 解码与播放",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/media3.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/media3.png",
       "versions": [
         {
           "version": "1.0.1",
@@ -169,7 +169,7 @@
       "name": "界面插件",
       "kind": "plugin",
       "description": "首页、设置与播放界面",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/ui.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/ui.png",
       "versions": [
         {
           "version": "1.0.8",
@@ -196,7 +196,7 @@
       "name": "QuickJS 运行时",
       "kind": "plugin",
       "description": "QuickJS 脚本引擎",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/quickjs.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/quickjs.png",
       "versions": [
         {
           "version": "1.0.1",
@@ -223,7 +223,7 @@
       "name": "网页",
       "kind": "plugin",
       "description": "从底部导航浏览网页，支持媒体资源与播放",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/webpages.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/webpages.png",
       "versions": [
         {
           "version": "1.0.1",
@@ -250,7 +250,7 @@
       "name": "计算器 Demo",
       "kind": "plugin",
       "description": "独立扩展示例：表达式计算",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/demo.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/demo.png",
       "versions": [
         {
           "version": "1.0.1",
@@ -277,7 +277,7 @@
       "name": "追剧",
       "kind": "plugin",
       "description": "追剧推荐、追更周历与剧评",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/zhuiju.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/zhuiju.png",
       "versions": [
         {
           "version": "1.0.1",
@@ -304,7 +304,7 @@
       "name": "Node.js 项目",
       "kind": "plugin",
       "description": "Node.js 项目导入、依赖安装与运行",
-      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/nodeprojects.png",
+      "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/nodeprojects.png",
       "versions": [
         {
           "version": "1.0.1",

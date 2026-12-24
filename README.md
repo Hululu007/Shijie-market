@@ -1,6 +1,6 @@
 # Shijie-market · 视界 插件市场
 
-这是 [视界](https://github.com/fandouniuniune-prog/Shijie)（Android 媒体播放器）的**公开插件市场目录**，只存放构建产物，不含源码。
+这是 [视界](https://github.com/fandouniuniune-prog/Shijie)（Android 媒体播放器）的**公开插件市场**：仓库里只放 `catalog.json` 与图标，包体一律走本仓的 Release 资产。
 
 ## 在 App 里使用
 
@@ -13,47 +13,72 @@ https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/catalog
 **只有这一个地址。** 下载线路不用改地址，也不用改前缀：目录里已内置 `mirrors`，连上之后：
 
 - 海外或能直连 GitHub 的环境，线路选「直连（推荐）」；
-- 国内网络，先在同一个对话框的「自定义加速前缀」填 `https://gh-proxy.com/`（表头能拉到目录），连上后在「下载线路」里选 **gh-proxy.com** 即可，所有包（含 37 MB 的 Node 运行时）都实测可下。
+- 国内网络，先在同一个对话框的「自定义加速前缀」填 `https://gh-proxy.com/`（表头能拉到目录），连上后在「下载线路」里选 **gh-proxy.com** 即可。
 
 这样做的原因：地址只写一份，避免出现「前缀化的第二份目录」和用户手输上百字符 URL；也不会因为目录本身已带前缀、又叠加一次前缀而拼成 `gh-proxy.com/https://gh-proxy.com/...` 死链。`gh-proxy.com` 属第三方中转，失效时换个可用镜像，只改 `mirrors` 一处、重新生成目录即可，包不用重打。
 
-## 重新生成
+## 发布形态：catalog 进 git，包进 Release
 
-在源码仓根目录里：
+| 位置 | 内容 |
+| --- | --- |
+| 仓库 `main` | `catalog.json`、`icons/*.png`、`README.md`、`.gitattributes` |
+| 标签 `market-<版本>` 的 Release 资产 | universal APK + 该版本有变化的 `<id>-<abi>.koreplugin` + `versions.json` |
 
-```powershell
-pwsh tools/make-market-icons.ps1 -Output ..\Shijie-market\icons
-pwsh tools/build-plugin-market.ps1 -FlatUrls `
-  -BaseUrl "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/" `
-  -IconBase "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/" `
-  -Mirrors "gh-proxy.com=https://gh-proxy.com/"
+`catalog.json` 里每个包的 `url` 形如：
+
+```
+https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.9/<文件>
 ```
 
-`-Mirrors` 可给多条（`名称=前缀`），宿主会把它们列成可选线路。换加速服务时改这一处重跑即可；`-IconBase` 留空则条目不带图标。
+为什么改成这样：一版一个 APK 加十几个插件包，如果每版都提交一次，仓库会线性膨胀——本仓曾因此涨到 500 MB（`.git` 里 22 个 `.koreplugin` 合计 153 MB，9 个 17 MB 的 APK 反复提交）。改成 Release 资产后，git 里每版只多几百行 JSON。
 
-## 关于 Git LFS
+旧标签（`market-1.0.3`～`market-1.0.8`）仍是「文件提交在仓库里 + raw 地址」的老形态，**没动过**；对应版本的安装链照旧可用。目录里没升版本的组件，其地址保持在原标签上，不会指向不存在的资产。
 
-**本仓不使用 LFS，这是刻意选择。** 实测（2026-12-23）：
+## 同步是自愈的，不需要主仓凭据
 
-| 情况 | 结果 |
-| --- | --- |
-| LFS 文件走 `raw.githubusercontent.com` | 返回 129 B 的 LFS 指针，不是包体 → 哈希校验必然失败 |
-| LFS 文件走 `media.githubusercontent.com/media/...` | 本机直连超时（国内不可用） |
-| `gh-proxy.com` + media 地址 | 可用（Range 206），但 4 MB 实测约 175 KB/s，37 MB 包需数分钟 |
+`.github/workflows/sync-from-main.yml`：
 
-也就是说，一旦转 LFS，所有下载地址都得改成 `media.githubusercontent.com`，国内只能靠「代理 + media」中转，速度明显差于现在的 `代理 + raw`。本仓是**纯分发仓**，保持普通文件是为了让 raw 通道能直接取到二进制。仓库体积靠「只保留当前版本」控制，需要压缩历史时再做一次 squash。
+- 每小时（`cron: 17 * * * *`）自己去看主仓有没有新的稳定 Release（`vX.Y.Z`），已同步过的版本直接跳过；
+- 也可以手动 **Run workflow**，填一个版本号立即同步；
+- 全程用本仓自带的 `GITHUB_TOKEN`（`contents: write`），不依赖任何 PAT。
 
+主仓的 `release.yml` 只负责发 Release（含 `versions.json` 资产），不再推本仓——跨仓写必须把能写本仓的 PAT 存进主仓 secret，不值得。
+
+发布逻辑不在本仓复刻：工作流从主仓**同一个 tag** 取 `tools/publish-market.py` 执行，脚本与产物版本永远配套。
+
+> GitHub 会在仓库连续 60 天没有活动后暂停 schedule。正常发版都有提交，不会触发；真遇到暂停，手动 Run workflow 一次即恢复。
 
 ## 内容说明
 
 | 文件 | 说明 |
 | --- | --- |
 | `catalog.json` | 市场索引（`schemaVersion: 1`），含本体与 11 个插件、各 ABI 版本号、体积与 SHA-256，以及内置的 `mirrors` 加速线路 |
-| `icons/<id>.png` | 各组件图标，由主仓 `tools/make-market-icons.ps1` 生成 |
-| `Shijie_Mobile_1.0.6-universal.apk` | 本体 APK（与主仓 `v1.0.6` 同一产物；旧版本包见对应 `market-1.0.x` 标签） |
-| `<id>-<abi>.koreplugin` | 插件包，`id` 为 ui / media3 / ijk / python / node / quickjs / java / demo / zhuiju / nodeprojects / webpages |
+| `icons/<id>.png` | 各组件图标，由主仓 `tools/make-market-icons.ps1` 生成，可重跑 |
+| `market-<版本>` Release | 该版的 APK、插件包与 `versions.json` |
 
-所有包均由 源码仓的 `tools/build-plugin-market.ps1 -FlatUrls` 从同一次 release 构建产物生成，`sha256` 按实际文件计算，宿主下载后会自行校验；签名证书 SHA-256 为 `b25fde7e99748f121df1d8f0d035761c1e6070429a6e2abb127922f87f92d019`。
+所有包的 `sha256` 按实际文件计算，宿主下载后自行校验；插件包签名证书 SHA-256 为 `b25fde7e99748f121df1d8f0d035761c1e6070429a6e2abb127922f87f92d019`，本体 APK 使用发布签名（指纹见主仓 `docs/开发构建与发布.md`）。
+
+## 重新生成目录（人工排查时用）
+
+在源码仓根目录：
+
+```powershell
+pwsh tools/make-market-icons.ps1 -Output ..\Shijie-market\icons
+```
+
+平时不需要手工动 `catalog.json`：同步工作流调用主仓的 `tools/publish-market.py --release-assets` 改写它。
+
+## 关于 Git LFS
+
+**本仓不使用 LFS，这是刻意选择**（旧标签里的包仍是普通文件）。实测（2026-12-23）：
+
+| 情况 | 结果 |
+| --- | --- |
+| LFS 文件走 `raw.githubusercontent.com` | 返回 129 B 的 LFS 指针，不是包体 → 哈希校验必然失败 |
+| LFS 文件走 `media.githubusercontent.com/media/...` | 本机直连超时（国内不可用） |
+| `gh-proxy.com` + media 地址 | 可用（Range 206），但速度明显差于「代理 + raw」 |
+
+新包走 Release 资产，本来就绕开了 raw/LFS 的差别：`releases/download/...` 直接给二进制。
 
 ## 来源与授权
 
