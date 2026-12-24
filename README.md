@@ -1,6 +1,6 @@
-# Koreplay-market · Free 插件市场
+# Koreplay-market · 视界 插件市场
 
-这是 [Free](https://github.com/fandouniuniune-prog/Koreplay)（Koreplay 的非官方二次开发版本）的**公开插件市场目录**，只存放构建产物，不含源码。
+这是 [视界](https://github.com/fandouniuniune-prog/Koreplay)（Android 媒体播放器）的**公开插件市场目录**，只存放构建产物，不含源码。
 
 ## 在 App 里使用
 
@@ -57,4 +57,4 @@ pwsh tools/build-plugin-market.ps1 -FlatUrls `
 
 ## 来源与授权
 
-本项目是社区镜像与二次开发，与原开发者（ingriddaleusag-dotcom）无隶属关系。上游代码以 AGPL-3.0 授权，原始版权与许可见主仓 `LICENSE` 与 README 顶部声明。
+本项目以 AGPL-3.0 授权，版权与来源声明见主仓 `LICENSE` 与 `NOTICE`。
