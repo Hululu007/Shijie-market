@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "name": "Free 插件市场",
-  "description": "Free 本体与官方签名插件的自建市场目录",
+  "name": "视界 插件市场",
+  "description": "视界 本体与自有签名插件的自建市场目录",
   "updatedAt": "2026-12-24T11:38:09+08:00",
   "mirrors": [
     {
@@ -12,7 +12,7 @@
   "entries": [
     {
       "id": "host",
-      "name": "Free 本体",
+      "name": "视界 本体",
       "kind": "host",
       "description": "播放器本体（含守卫与插件框架）",
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Koreplay-market/main/icons/host.png",
