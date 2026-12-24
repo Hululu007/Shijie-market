@@ -100,11 +100,13 @@ jobs:
           for f in "$RUNNER_TEMP"/assets/*.koreplugin; do
             name="$(basename "$f")"
             stem="${name%.koreplugin}"
+            # 主仓资产名是 <pid>-<abi>-v<版本>.koreplugin（abi 在中间），
+            # publish-market.py 认的是 <pid>/<abi>/<pid>-<abi>.koreplugin。
             for abi in arm64-v8a armeabi-v7a; do
-              if [[ "$stem" == *-"$abi" ]]; then
-                pid="${stem%-$abi}"
+              if [[ "$stem" == *-"$abi"-v* ]]; then
+                pid="${stem%%-$abi-v*}"
                 mkdir -p "$RUNNER_TEMP/plugins/$pid/$abi"
-                cp "$f" "$RUNNER_TEMP/plugins/$pid/$abi/$name"
+                cp "$f" "$RUNNER_TEMP/plugins/$pid/$abi/$pid-$abi.koreplugin"
                 break
               fi
             done
