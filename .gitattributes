@@ -1,0 +1,6 @@
+# 市场仓里的二进制一律不做文本处理：避免 Windows 上 autocrlf 把包改坏，
+# 也让 diff/merge 不把它们当文本比较。
+*.apk binary
+*.koreplugin binary
+*.png binary
+*.jpg binary
