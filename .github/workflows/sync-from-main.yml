@@ -148,6 +148,28 @@ jobs:
             echo "没有需要上传的资产（本次只有 catalog 变化）" >> "$GITHUB_STEP_SUMMARY"
           fi
 
+      - name: 守住：只有 catalog.json 进仓库
+        if: steps.resolve.outputs.skip != 'true'
+        run: |
+          set -euo pipefail
+          # 本仓的发布形态是「catalog.json 进 git，包体进 Release 资产」。
+          # 一旦有脚本或参数退回老形态，二进制就会重新出现在工作树里——这里直接拦死。
+          dirty="$(git status --porcelain)"
+          if [[ -z "$dirty" ]]; then
+            echo "工作树干净" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          unexpected="$(printf '%s\n' "$dirty" | grep -vE '^.. catalog\.json$' || true)"
+          if [[ -n "$unexpected" ]]; then
+            {
+              echo "错误：本仓只允许 catalog.json 变化，以下文件不该出现："
+              printf '%s\n' "$unexpected"
+            } >> "$GITHUB_STEP_SUMMARY"
+            printf '%s\n' "$unexpected" >&2
+            exit 1
+          fi
+          echo "只有 catalog.json 变化，符合发布形态" >> "$GITHUB_STEP_SUMMARY"
+
       - name: 提交 catalog 并打标签
         if: steps.resolve.outputs.skip != 'true'
         env:

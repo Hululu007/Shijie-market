@@ -1,0 +1,10 @@
+# 二进制不进仓库：插件包与本体 APK 都走各标签的 Release 资产
+# （https://github.com/<owner>/Shijie-market/releases/download/<tag>/<文件>）。
+# 仓库里只留 catalog.json 与图标，否则每发一版就线性膨胀——本仓曾因每版提交
+# 22 个 .koreplugin（153 MB）+ 17 MB 级 APK 涨到 465 MB。
+#
+# 历史提交与旧标签（market-1.0.3 ~ market-1.0.8）里的文件不受影响：
+# 那些标签仍是「文件提交在仓库里 + raw 地址」的老形态，raw 地址照旧可下载，
+# 所以这里只挡住新提交，不做历史重写（重写会断掉旧版本的安装链）。
+*.koreplugin
+*.apk

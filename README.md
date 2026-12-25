@@ -34,11 +34,13 @@ https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.
 
 旧标签（`market-1.0.3`～`market-1.0.8`）仍是「文件提交在仓库里 + raw 地址」的老形态，**没动过**；对应版本的安装链照旧可用。目录里没升版本的组件，其地址保持在原标签上，不会指向不存在的资产。
 
+`main` 分支上那 22 个 `.koreplugin` 已经用 `git rm --cached` 摘出索引（本地文件仍在，历史与旧标签里的副本也仍在），并由 `.gitignore` 挡住新的提交——否则每次 clone 都要把这 153 MB 下到工作树里。工作流里有一道断言（「守住：只有 catalog.json 进仓库」），除 `catalog.json` 之外只要出现任何改动就直接失败，防止悄悄退回老形态。
+
 ## 同步是自愈的，不需要主仓凭据
 
 `.github/workflows/sync-from-main.yml`：
 
-- 每小时（`cron: 17 * * * *`）自己去看主仓有没有新的稳定 Release（`vX.Y.Z`），已同步过的版本直接跳过；
+- 每小时三个 tick（`cron: 7,27,47 * * * *`）自己去看主仓有没有新的稳定 Release（`vX.Y.Z`），已同步过的版本直接跳过。GitHub 的 schedule 是尽力而为：实测本仓会出现连续多个整点不投递，所以一个整点留了三枪，任一命中即可，空跑约 15~25 秒且不写任何东西；发版两小时后仍没有 `market-<版本>` 就手动 Run workflow 补一次。
 - 也可以手动 **Run workflow**，填一个版本号立即同步；
 - 全程用本仓自带的 `GITHUB_TOKEN`（`contents: write`），不依赖任何 PAT。
 
