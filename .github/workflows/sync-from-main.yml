@@ -75,8 +75,17 @@ jobs:
             echo "skip=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          # 验收门禁：只有带 acceptance.json 的 Release 才允许进市场。
+          # acceptance.json 由真机验收通过后手动上传（内容见 docs/SOP-上游跟踪与发版.md）。
+          # 判定口径对齐上游：先发 Release 供内测安装，验收通过再对外分发。
+          if ! gh api "repos/$UPSTREAM_REPO/releases/tags/v$version" --jq '.assets[].name' 2>/dev/null \
+              | grep -qx 'acceptance.json'; then
+            echo "v$version 未验收（Release 缺 acceptance.json），本次不收录；验收后重跑或等下一次 tick" >> "$GITHUB_STEP_SUMMARY"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           echo "skip=false" >> "$GITHUB_OUTPUT"
-          echo "目标版本：$version"
+          echo "目标版本：$version（已验收）"
 
       - name: 下载主仓 Release 资产
         if: steps.resolve.outputs.skip != 'true'
