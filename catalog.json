@@ -325,6 +325,60 @@
           "publishedAt": "2026-12-23"
         }
       ]
+    },
+    {
+      "id": "novel",
+      "name": "小说",
+      "kind": "plugin",
+      "description": "底部导航里的书城：支持多书源聚合搜索、书架、章节下载与离线阅读",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.16/novel-armeabi-v7a.koreplugin",
+          "size": 160664,
+          "sha256": "1b47deb8272f0ad433ab792edc03911851ab39b501296e769374861221e3d530",
+          "minSdk": 26,
+          "publishedAt": "2026-12-28"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.16/novel-arm64-v8a.koreplugin",
+          "size": 160665,
+          "sha256": "8f34672c2d551002459a211f2e3ba7603230ea34a17bba3f2094097e149b46ef",
+          "minSdk": 26,
+          "publishedAt": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "comic",
+      "name": "漫画",
+      "kind": "plugin",
+      "description": "底部导航里的漫画库：支持多站点检索、书架、章节预加载与在线阅读",
+      "icon": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.16/comic-armeabi-v7a.koreplugin",
+          "size": 165165,
+          "sha256": "285eec3c989d4ba30420c5361952072b50c5626acf006a5718735753530ca3ee",
+          "minSdk": 26,
+          "publishedAt": "2026-12-28"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.16/comic-arm64-v8a.koreplugin",
+          "size": 165165,
+          "sha256": "f524c334f13541e0eb66d4eec6fda767a9d8afa3312aed6e958a7bd2abf252f0",
+          "minSdk": 26,
+          "publishedAt": "2026-12-28"
+        }
+      ]
     }
   ]
 }
