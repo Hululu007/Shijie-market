@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "视界 插件市场",
   "description": "视界 本体与自有签名插件的自建市场目录",
-  "updatedAt": "2026-12-25T10:08:13+00:00",
+  "updatedAt": "2026-12-28T02:49:14+00:00",
   "mirrors": [
     {
       "name": "gh-proxy.com",
@@ -18,13 +18,13 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/host.png",
       "versions": [
         {
-          "version": "1.0.13",
+          "version": "1.0.15",
           "abi": "universal",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.13/Shijie_Mobile_1.0.13-universal.apk",
-          "size": 17127683,
-          "sha256": "624d17df9d6c36232576bdfda74264becad0b749a99a9aea1025cf7030bad80e",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.15/Shijie_Mobile_1.0.15-universal.apk",
+          "size": 17131779,
+          "sha256": "5aae4568324248b5a2bc1c8878f1dc003c00665b5322b808ee4f305e6ebe8b5a",
           "minSdk": 26,
-          "publishedAt": "2026-12-25",
+          "publishedAt": "2026-12-28",
           "notes": "覆盖安装需与已安装本体同签名"
         }
       ]
@@ -172,20 +172,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/ui.png",
       "versions": [
         {
-          "version": "1.0.13",
+          "version": "1.0.15",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.13/ui-armeabi-v7a.koreplugin",
-          "size": 5313059,
-          "sha256": "fc647dfdb7df5c935f3245e487198c44112a9824d6c7b7d078a294b03848a05c",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.15/ui-armeabi-v7a.koreplugin",
+          "size": 5313926,
+          "sha256": "b518a55d186b940108abf7b1653df13f8587bcd6d69df43a8d1edbcd0af8edd0",
           "minSdk": 26,
           "publishedAt": "2026-12-24"
         },
         {
-          "version": "1.0.13",
+          "version": "1.0.15",
           "abi": "arm64-v8a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.13/ui-arm64-v8a.koreplugin",
-          "size": 5313376,
-          "sha256": "5c6d186f3d6d2ebbf90a487686f6a29f084d7240753011c77b12e516275c2b8f",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.15/ui-arm64-v8a.koreplugin",
+          "size": 5314241,
+          "sha256": "6f0a74d01af6b87b68d28caf2b9bee3fd97380e507982bb6009fe5ce05ea8fcb",
           "minSdk": 26,
           "publishedAt": "2026-12-24"
         }
