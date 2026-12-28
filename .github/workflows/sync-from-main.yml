@@ -123,6 +123,9 @@ jobs:
           # 发布脚本与本次 Release 同一提交，避免脚本与产物版本错配
           curl -fsSL "https://raw.githubusercontent.com/$UPSTREAM_REPO/v${VERSION}/tools/publish-market.py" \
             -o "$RUNNER_TEMP/publish-market.py"
+          # 新组件的展示信息：catalog 里还没有的组件靠它补条目，否则市场里只会显示组件标识
+          curl -fsSL "https://raw.githubusercontent.com/$UPSTREAM_REPO/v${VERSION}/tools/plugin-api/components.json" \
+            -o "$RUNNER_TEMP/components.json"
           echo "APK：$(basename "$apk")"
           echo "插件包：$(find "$RUNNER_TEMP/plugins" -name '*.koreplugin' | wc -l) 个"
 
@@ -138,6 +141,7 @@ jobs:
             --apk "$RUNNER_TEMP/assets/Shijie_Mobile_${VERSION}-universal.apk" \
             --plugins-dir "$RUNNER_TEMP/plugins" \
             --versions-file "$RUNNER_TEMP/assets/versions.json" \
+            --components-file "$RUNNER_TEMP/components.json" \
             --base-url "https://github.com/${GITHUB_REPOSITORY}/releases/download" \
             --tag "market-${VERSION}" \
             --release-assets \
