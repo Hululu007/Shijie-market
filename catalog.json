@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "视界 插件市场",
   "description": "视界 本体与自有签名插件的自建市场目录",
-  "updatedAt": "2026-12-29T05:23:08+00:00",
+  "updatedAt": "2026-12-29T06:32:55+00:00",
   "mirrors": [
     {
       "name": "gh-proxy.com",
@@ -18,11 +18,11 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/host.png",
       "versions": [
         {
-          "version": "1.0.26",
+          "version": "1.0.27",
           "abi": "universal",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.26/Shijie_Mobile_1.0.26-universal.apk",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/Shijie_Mobile_1.0.27-universal.apk",
           "size": 17160451,
-          "sha256": "23f43016c66e9d0edd3f8080d211d3efcdebe3c0cde79fe2ddd38a5a9256a461",
+          "sha256": "f2ea00802b2a1de8b1e938d8674b31c4717fb18636724b2d6b8b537abc4ecc71",
           "minSdk": 26,
           "publishedAt": "2026-12-29",
           "notes": "覆盖安装需与已安装本体同签名"
@@ -37,20 +37,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/python.png",
       "versions": [
         {
-          "version": "1.0.3",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.21/python-armeabi-v7a.koreplugin",
-          "size": 12294146,
-          "sha256": "1e2e9300d95c4575fc26960a3a21a7f300302fb9a8b1257b09ed1a5fc926817c",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/python-armeabi-v7a.koreplugin",
+          "size": 12294147,
+          "sha256": "2f33258ec7775bc336c3354b8327076ecd44a2d988d314f27869b9325e716f57",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.3",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.21/python-arm64-v8a.koreplugin",
-          "size": 12944283,
-          "sha256": "43f3c2159bf1638c4f03728aa41b3f324b353de994f130e0b8bf22b74b2d7f5a",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/python-arm64-v8a.koreplugin",
+          "size": 12944285,
+          "sha256": "83d34d9327986f2b01f1831d1515b75b7eadf00b834d9e41a2156caff8164718",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -64,20 +64,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/node.png",
       "versions": [
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/node-armeabi-v7a.koreplugin",
-          "size": 36272514,
-          "sha256": "dbdc881b60357f632cdc370f000736ffcea5396b80ba5a30883b6f6e220b055a",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/node-armeabi-v7a.koreplugin",
+          "size": 36272499,
+          "sha256": "a161b757deec46a99a2196eb04bafa686d66791bde06bb3242f96d9e03672c84",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/node-arm64-v8a.koreplugin",
-          "size": 37245528,
-          "sha256": "720d482b5469ee28118dacff9609b7fdb29f986d5c65d49e39e0408a54c124ca",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/node-arm64-v8a.koreplugin",
+          "size": 37245510,
+          "sha256": "83692baed45a9c179594aecb5fc122510a2e55b5c9f7b6dc9aebc3e7f1a4badb",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -91,20 +91,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/ijk.png",
       "versions": [
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/ijk-armeabi-v7a.koreplugin",
-          "size": 5844625,
-          "sha256": "d56e1714634e933e673fd11c3d87b8ea8beb5fdd7697ab70168c627650215642",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/ijk-armeabi-v7a.koreplugin",
+          "size": 5844626,
+          "sha256": "7863c04b50f1fe400ee26005d3259524eb4f7ea5b1656c9a6d3a0004fbc7306b",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/ijk-arm64-v8a.koreplugin",
-          "size": 6253137,
-          "sha256": "490d38287ca9fa0a75cc8aee12cbaba83334c2981b46ebc911bc93ac38f47cf7",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/ijk-arm64-v8a.koreplugin",
+          "size": 6253138,
+          "sha256": "fe15f8c4e5507c3e62884d5a23246abf79fc3f073172b49f1bd249ed3ba45814",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -118,20 +118,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/java.png",
       "versions": [
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/java-armeabi-v7a.koreplugin",
-          "size": 16198,
-          "sha256": "a271a98bc10efa65392b826066dfc57ec41827293bc304da06867ffe3715cff7",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/java-armeabi-v7a.koreplugin",
+          "size": 16199,
+          "sha256": "de63c96e9cdeace4cd2de0e9e68a5911ca318f8db8832d6be0293fb5614777f8",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/java-arm64-v8a.koreplugin",
-          "size": 16195,
-          "sha256": "a49cacb0b2801cb514ddf9cc09f86ac5062cc28a3e23a782b0404851a86313f4",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/java-arm64-v8a.koreplugin",
+          "size": 16196,
+          "sha256": "321a0f410238c831a074c25003a7f6104de53b1bbb33f8576e040bb7bf675d15",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -145,20 +145,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/media3.png",
       "versions": [
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/media3-armeabi-v7a.koreplugin",
-          "size": 13463731,
-          "sha256": "57b55257904ae6c5511f534303c2f00735d8ce63b75246eadbb54df700a029fc",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/media3-armeabi-v7a.koreplugin",
+          "size": 13463659,
+          "sha256": "ae31ba35ef0a7cf91668ca12df98484fb83e2682adbae2b11374285b3993454b",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/media3-arm64-v8a.koreplugin",
-          "size": 14089613,
-          "sha256": "a8cce1688907f5961790adca9ad3e3ed77ca3e1ea581a336cae19b209c02fc3e",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/media3-arm64-v8a.koreplugin",
+          "size": 14089674,
+          "sha256": "13a750f7e695d817b6fb48b3ac34221d5b23e07da2768300b666a52806da1841",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -172,20 +172,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/ui.png",
       "versions": [
         {
-          "version": "1.0.26",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.26/ui-armeabi-v7a.koreplugin",
-          "size": 5725418,
-          "sha256": "a78c3cf5ce1fd8880c7971514acc4d21beebb8bef75a2f606c8643e1b2288ae3",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/ui-armeabi-v7a.koreplugin",
+          "size": 5736224,
+          "sha256": "2bc1a924fb17c52b5746a46d43cc5ac2fab91775d12004a54545e5c294c1d481",
           "minSdk": 26,
           "publishedAt": "2026-12-24"
         },
         {
-          "version": "1.0.26",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.26/ui-arm64-v8a.koreplugin",
-          "size": 5725733,
-          "sha256": "ecff5002a8410880e5d5c36dee97ce9bef57b66e6b8b0b418dc9687717a8b80f",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/ui-arm64-v8a.koreplugin",
+          "size": 5736539,
+          "sha256": "9aa33810814126a6e655a4be553c9e08ed90f9c10e7b7996b0426d4b5a930db9",
           "minSdk": 26,
           "publishedAt": "2026-12-24"
         }
@@ -199,20 +199,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/quickjs.png",
       "versions": [
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/quickjs-armeabi-v7a.koreplugin",
-          "size": 880795,
-          "sha256": "638b9cea2354c06a7f74a303f1afab249c71b105ee05be147760e4ded62b343d",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/quickjs-armeabi-v7a.koreplugin",
+          "size": 880797,
+          "sha256": "1bb53753e4332a381b9c97e014575dd10e056b2a6b35142eaad951eab7736344",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/quickjs-arm64-v8a.koreplugin",
-          "size": 929591,
-          "sha256": "1751a911d142d32736dd7ddfdbf9b5b97cac63873e9889ece09405b7533b77ba",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/quickjs-arm64-v8a.koreplugin",
+          "size": 929592,
+          "sha256": "cb8336818667bb27069d160fcb7d179ad6a460061121aa292a71de417f04d096",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -226,20 +226,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/webpages.png",
       "versions": [
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/webpages-armeabi-v7a.koreplugin",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/webpages-armeabi-v7a.koreplugin",
           "size": 112724,
-          "sha256": "6973c03818cdaf6fb1fddc217250e1ed4b7c4c57efa955e9d519701c2f7052f0",
+          "sha256": "670e3c3ac9910b30361348ccf889bc28e1d43b8b15771428cb59641421be5503",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/webpages-arm64-v8a.koreplugin",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/webpages-arm64-v8a.koreplugin",
           "size": 112722,
-          "sha256": "6058ada619c6ac1bff057289281e8d74b04bea246b29af4cf65254f1f22609f8",
+          "sha256": "be9afff0fc0c54145ca4e4be1e4561e8294687e4c4ebe212277445fbfd6b9d4b",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -253,20 +253,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/demo.png",
       "versions": [
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/demo-armeabi-v7a.koreplugin",
-          "size": 66700,
-          "sha256": "0db5ab51274feeda11b01fb4448a9e917f06492b9246bd3f2391fbfa61a94094",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/demo-armeabi-v7a.koreplugin",
+          "size": 66702,
+          "sha256": "b45e1b104827847ee0e62c07a66ca4c806b992293ba67da9481bd71c1926f565",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/demo-arm64-v8a.koreplugin",
-          "size": 66697,
-          "sha256": "16f766caafae30186cff0328449ccc794046340a41cf9c3a6ecc411bff6c0ce7",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/demo-arm64-v8a.koreplugin",
+          "size": 66699,
+          "sha256": "a7bb998e19b31f70fbad44328eeee49938bcc89a926d3ff808a78de1c75a1dfe",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -280,20 +280,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/zhuiju.png",
       "versions": [
         {
-          "version": "1.0.2",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.22/zhuiju-armeabi-v7a.koreplugin",
-          "size": 638353,
-          "sha256": "ed381d90f2447ac8864571e4bbda56e42a94e5eb0c0823ec0b1e60386af04918",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/zhuiju-armeabi-v7a.koreplugin",
+          "size": 638356,
+          "sha256": "ca4ce550e224295e23aa142eff5005591b40b4e2d3e29538483794078778308b",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.2",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.22/zhuiju-arm64-v8a.koreplugin",
-          "size": 638350,
-          "sha256": "fede28bce5482a59bdbcc46c51b6ef8dbb0aefc0f7c65d4e781b3e237d46bdf9",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/zhuiju-arm64-v8a.koreplugin",
+          "size": 638352,
+          "sha256": "15b62fe73ce7683e4f2994e5ff13be93faee7e874295b73f03480b754f0af2e1",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -307,20 +307,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/nodeprojects.png",
       "versions": [
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/nodeprojects-armeabi-v7a.koreplugin",
-          "size": 227923,
-          "sha256": "2143b1ba972efa0da4b60087c8eb4ac81fce64efba649dd964f3802bf5d8e891",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/nodeprojects-armeabi-v7a.koreplugin",
+          "size": 227924,
+          "sha256": "2ffabbf63d2d49d6ed7282972c12876d8d871264c687d5a74320f1278b74a209",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.1",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/nodeprojects-arm64-v8a.koreplugin",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/nodeprojects-arm64-v8a.koreplugin",
           "size": 227924,
-          "sha256": "230d05b9c05118d44a58cb47b114e33e773afadbb1322e6dceb4a3ccd732b8a9",
+          "sha256": "acaa7c67452d001962f40cfab0fd3ec758614ec37a15c3523610c7a386fcdac7",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -334,20 +334,20 @@
       "icon": "",
       "versions": [
         {
-          "version": "1.0.2",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.20/novel-armeabi-v7a.koreplugin",
-          "size": 249489,
-          "sha256": "e4e3349ff779530425c8fb69c004c4f84f7e6ad776720c21624333255ee005c7",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/novel-armeabi-v7a.koreplugin",
+          "size": 252135,
+          "sha256": "91c12d493f890984f0dc735a83d84c5fbad4d9e5a0d8f37808aa8eaac59e058f",
           "minSdk": 26,
           "publishedAt": "2026-12-28"
         },
         {
-          "version": "1.0.2",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.20/novel-arm64-v8a.koreplugin",
-          "size": 249486,
-          "sha256": "f44ed70b6f21cc4a0bca42af78bf09a8c2963c8df2f4293ab8369a6905054e5f",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/novel-arm64-v8a.koreplugin",
+          "size": 252131,
+          "sha256": "583a48682b8843193c5b5ed8a755e8abe946fbbfd35f80971439272d6746eecc",
           "minSdk": 26,
           "publishedAt": "2026-12-28"
         }
@@ -361,20 +361,20 @@
       "icon": "",
       "versions": [
         {
-          "version": "1.0.2",
+          "version": "1.0.27",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.20/comic-armeabi-v7a.koreplugin",
-          "size": 212357,
-          "sha256": "82a7f8b427c252d09fc610d8cb58d42b4ba4746053f629a14fa32dc24033f3c3",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/comic-armeabi-v7a.koreplugin",
+          "size": 216087,
+          "sha256": "35b01cd403f2ef2b43223ada989b79650ee8200b5be96abe5ebb5722dac4c471",
           "minSdk": 26,
           "publishedAt": "2026-12-28"
         },
         {
-          "version": "1.0.2",
+          "version": "1.0.27",
           "abi": "arm64-v8a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.20/comic-arm64-v8a.koreplugin",
-          "size": 212354,
-          "sha256": "5ca0ac151b733229f418433b02159585b88432add7286142d4ef1e98529591bd",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.27/comic-arm64-v8a.koreplugin",
+          "size": 216086,
+          "sha256": "a5db1ad68ed22019f1abdc8ada563599bc72c3cbaaacbaa423302aba5a447ebb",
           "minSdk": 26,
           "publishedAt": "2026-12-28"
         }
