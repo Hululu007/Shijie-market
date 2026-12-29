@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "视界 插件市场",
   "description": "视界 本体与自有签名插件的自建市场目录",
-  "updatedAt": "2026-12-29T02:07:12+00:00",
+  "updatedAt": "2026-12-29T03:08:20+00:00",
   "mirrors": [
     {
       "name": "gh-proxy.com",
@@ -18,11 +18,11 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/host.png",
       "versions": [
         {
-          "version": "1.0.21",
+          "version": "1.0.22",
           "abi": "universal",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.21/Shijie_Mobile_1.0.21-universal.apk",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.22/Shijie_Mobile_1.0.22-universal.apk",
           "size": 17160451,
-          "sha256": "82f27fb47c23aa61f68f7ba42911cca9b40f32b7f7359472ef788e6c7fd7c918",
+          "sha256": "4e512596c3b04f8e8f55bdc415546a6508c5a06a2d916570b7894257008b2974",
           "minSdk": 26,
           "publishedAt": "2026-12-29",
           "notes": "覆盖安装需与已安装本体同签名"
@@ -172,20 +172,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/ui.png",
       "versions": [
         {
-          "version": "1.0.21",
+          "version": "1.0.22",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.21/ui-armeabi-v7a.koreplugin",
-          "size": 5709460,
-          "sha256": "699c8d374ea86219943b4630c7aea001892e804a2f5eef71ae4cc8e5364cc699",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.22/ui-armeabi-v7a.koreplugin",
+          "size": 5709410,
+          "sha256": "8d9b11b3cd206514fd1d07c6dce9f970cc7a3950def5e2622eda645cc93e22eb",
           "minSdk": 26,
           "publishedAt": "2026-12-24"
         },
         {
-          "version": "1.0.21",
+          "version": "1.0.22",
           "abi": "arm64-v8a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.21/ui-arm64-v8a.koreplugin",
-          "size": 5709774,
-          "sha256": "7948d2efd96363f4a9e5449b9d413908bc52dd73204cff3e806a14b6363fcdef",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.22/ui-arm64-v8a.koreplugin",
+          "size": 5709725,
+          "sha256": "fb3b896137c40dddcaa3a028f56bdce87693e8a6547f015208baafed0a17501a",
           "minSdk": 26,
           "publishedAt": "2026-12-24"
         }
@@ -280,20 +280,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/zhuiju.png",
       "versions": [
         {
-          "version": "1.0.1",
+          "version": "1.0.2",
           "abi": "armeabi-v7a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/zhuiju-armeabi-v7a.koreplugin",
-          "size": 637746,
-          "sha256": "6fe4c6f2619b01c20f2495b7488d4d221691ab3ebe81ce4c321a6b5ec0e563c7",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.22/zhuiju-armeabi-v7a.koreplugin",
+          "size": 638353,
+          "sha256": "ed381d90f2447ac8864571e4bbda56e42a94e5eb0c0823ec0b1e60386af04918",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.1",
+          "version": "1.0.2",
           "abi": "arm64-v8a",
-          "url": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/market-1.0.8/zhuiju-arm64-v8a.koreplugin",
-          "size": 637745,
-          "sha256": "948bd89cc825d80df193feb5e6abacaf546fd4d635a73f2b9957fd8364e4f78b",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.22/zhuiju-arm64-v8a.koreplugin",
+          "size": 638350,
+          "sha256": "fede28bce5482a59bdbcc46c51b6ef8dbb0aefc0f7c65d4e781b3e237d46bdf9",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
