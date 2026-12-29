@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "视界 插件市场",
   "description": "视界 本体与自有签名插件的自建市场目录",
-  "updatedAt": "2026-12-29T00:37:14+00:00",
+  "updatedAt": "2026-12-29T02:07:12+00:00",
   "mirrors": [
     {
       "name": "gh-proxy.com",
@@ -18,11 +18,11 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/host.png",
       "versions": [
         {
-          "version": "1.0.20",
+          "version": "1.0.21",
           "abi": "universal",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.20/Shijie_Mobile_1.0.20-universal.apk",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.21/Shijie_Mobile_1.0.21-universal.apk",
           "size": 17160451,
-          "sha256": "e2be0a16f69fe5268b20f95fcfc8f1e879e5424398e50dd65e0b1a45cdf474f4",
+          "sha256": "82f27fb47c23aa61f68f7ba42911cca9b40f32b7f7359472ef788e6c7fd7c918",
           "minSdk": 26,
           "publishedAt": "2026-12-29",
           "notes": "覆盖安装需与已安装本体同签名"
@@ -37,20 +37,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/python.png",
       "versions": [
         {
-          "version": "1.0.2",
+          "version": "1.0.3",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.13/python-armeabi-v7a.koreplugin",
-          "size": 12294158,
-          "sha256": "20098aca3a9fed95c2a2cc7df346732c7f2ec76a644c03ae23f3e19889eff71f",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.21/python-armeabi-v7a.koreplugin",
+          "size": 12294146,
+          "sha256": "1e2e9300d95c4575fc26960a3a21a7f300302fb9a8b1257b09ed1a5fc926817c",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         },
         {
-          "version": "1.0.2",
+          "version": "1.0.3",
           "abi": "arm64-v8a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.13/python-arm64-v8a.koreplugin",
-          "size": 12944293,
-          "sha256": "9ebafd121971230508ca6707dae8068bdd27e82dca20d27c1ea6098137c1d70e",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.21/python-arm64-v8a.koreplugin",
+          "size": 12944283,
+          "sha256": "43f3c2159bf1638c4f03728aa41b3f324b353de994f130e0b8bf22b74b2d7f5a",
           "minSdk": 26,
           "publishedAt": "2026-12-23"
         }
@@ -172,20 +172,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/ui.png",
       "versions": [
         {
-          "version": "1.0.20",
+          "version": "1.0.21",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.20/ui-armeabi-v7a.koreplugin",
-          "size": 5699288,
-          "sha256": "b3d87daa60a9776aa30aa6d69633258ef269890d160655dcb534eff3d7b77da6",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.21/ui-armeabi-v7a.koreplugin",
+          "size": 5709460,
+          "sha256": "699c8d374ea86219943b4630c7aea001892e804a2f5eef71ae4cc8e5364cc699",
           "minSdk": 26,
           "publishedAt": "2026-12-24"
         },
         {
-          "version": "1.0.20",
+          "version": "1.0.21",
           "abi": "arm64-v8a",
-          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.20/ui-arm64-v8a.koreplugin",
-          "size": 5699606,
-          "sha256": "645342d249c7411e6aa887af769556be5864f806607686b771b79335d5375e0f",
+          "url": "https://github.com/fandouniuniune-prog/Shijie-market/releases/download/market-1.0.21/ui-arm64-v8a.koreplugin",
+          "size": 5709774,
+          "sha256": "7948d2efd96363f4a9e5449b9d413908bc52dd73204cff3e806a14b6363fcdef",
           "minSdk": 26,
           "publishedAt": "2026-12-24"
         }
