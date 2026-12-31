@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "视界 插件市场",
   "description": "视界 本体与自有签名插件的自建市场目录",
-  "updatedAt": "2026-12-30T11:22:05+00:00",
+  "updatedAt": "2026-12-31T06:59:26+00:00",
   "mirrors": [
     {
       "name": "gh-proxy.com",
@@ -18,13 +18,13 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/host.png",
       "versions": [
         {
-          "version": "1.0.51",
+          "version": "1.0.53",
           "abi": "universal",
-          "url": "https://github.com/Hululu007/Shijie-market/releases/download/market-1.0.51/Shijie_Mobile_1.0.51-universal.apk",
-          "size": 17279168,
-          "sha256": "7791bc555593290ca6f4cbabe02cb79cc5e809a85b8c540d79fc1225475764e7",
+          "url": "https://github.com/Hululu007/Shijie-market/releases/download/market-1.0.53/Shijie_Mobile_1.0.53-universal.apk",
+          "size": 17283264,
+          "sha256": "cc3e9adcd3298dfacab513f3069dbb36562285c004e27a86e831fd120e76c7d9",
           "minSdk": 26,
-          "publishedAt": "2026-12-30",
+          "publishedAt": "2026-12-31",
           "notes": "覆盖安装需与已安装本体同签名"
         }
       ]
@@ -172,20 +172,20 @@
       "icon": "https://raw.githubusercontent.com/fandouniuniune-prog/Shijie-market/main/icons/ui.png",
       "versions": [
         {
-          "version": "1.0.51",
+          "version": "1.0.53",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/Hululu007/Shijie-market/releases/download/market-1.0.51/ui-armeabi-v7a.koreplugin",
-          "size": 5799462,
-          "sha256": "f4e18aca399ffe493eeb6aaa74d1500d2bd91d59997d757fe42687cba6195e39",
+          "url": "https://github.com/Hululu007/Shijie-market/releases/download/market-1.0.53/ui-armeabi-v7a.koreplugin",
+          "size": 5800186,
+          "sha256": "0ea1c2d56dbe0808997b6ddfc598812bb259a5d9802b2396281bdd95c2fd3ec4",
           "minSdk": 26,
           "publishedAt": "2026-12-24"
         },
         {
-          "version": "1.0.51",
+          "version": "1.0.53",
           "abi": "arm64-v8a",
-          "url": "https://github.com/Hululu007/Shijie-market/releases/download/market-1.0.51/ui-arm64-v8a.koreplugin",
-          "size": 5799784,
-          "sha256": "8651e5cde87e1f84bfeb8ff67c8394d358b30f8e5c044198678b07256cbd8e22",
+          "url": "https://github.com/Hululu007/Shijie-market/releases/download/market-1.0.53/ui-arm64-v8a.koreplugin",
+          "size": 5800501,
+          "sha256": "68c98d7ffc7cad30dedf141dfcc3a6b5303e73c48171b19a8d10bff10989b20a",
           "minSdk": 26,
           "publishedAt": "2026-12-24"
         }
